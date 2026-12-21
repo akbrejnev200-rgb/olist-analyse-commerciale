@@ -1,0 +1,9 @@
+# Données brutes : à télécharger sur Kaggle (voir data/README.md)
+data/*.csv
+data/*.zip
+
+# Fichiers temporaires
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
